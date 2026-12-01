@@ -11,7 +11,7 @@
 
 ---
 
-<h3 quote align='center'>Some of the things you read you get an immediate reaction to so I've stopped reading things now.</h3 quote>
+<h3 quote align='center'>You can use all the quantitative data you can get, but you still have to distrust it and use your own intelligence and judgment.</h3 quote>
 
 ---
 
